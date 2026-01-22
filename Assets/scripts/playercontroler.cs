@@ -30,7 +30,8 @@ public class playercontroler : MonoBehaviour
     {
         if (transform.position.y < -12)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            SceneManager.LoadScene(1);
+            
         }
     }
     void ProcessInput()
