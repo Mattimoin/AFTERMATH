@@ -1,4 +1,0 @@
-repository "AFTERMATH 2026-01-22_14-22-37/AFTERMATH@9072335407900@cloud"
-  path "/"
-    br "/main"
-    co "/main"
