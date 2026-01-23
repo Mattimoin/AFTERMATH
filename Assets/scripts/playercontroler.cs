@@ -5,6 +5,9 @@ using UnityEngine.SceneManagement;
 
 public class playercontroler : MonoBehaviour
 {
+    
+
+    #region JUMP
     private bool grounded = true;
     public Rigidbody2D rb2d;
 
@@ -20,7 +23,7 @@ public class playercontroler : MonoBehaviour
     {
         grounded = false;
     }
-    
+    #endregion
     void Update()
     {
         ProcessInput();
@@ -34,6 +37,7 @@ public class playercontroler : MonoBehaviour
             
         }
     }
+    #region MOVEMENT
     void ProcessInput()
     {
         rb2d.linearVelocity = new Vector2(0, rb2d.linearVelocity.y);
@@ -49,7 +53,8 @@ public class playercontroler : MonoBehaviour
         {
             rb2d.AddForce(new Vector2(0, 600));
         }
-        
+        #endregion
+
     }
 
 }

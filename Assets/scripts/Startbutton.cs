@@ -16,6 +16,6 @@ public class Startbutton : MonoBehaviour
     void switchtogame()
     {
         SceneManager.LoadScene(0);
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+   
     }
 }
