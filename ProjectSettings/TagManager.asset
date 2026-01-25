@@ -8,7 +8,7 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
   - 
@@ -41,8 +41,20 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: New Layer 1
+  - name: Background
     uniqueID: 4232804997
+    locked: 0
+  - name: Midground
+    uniqueID: 167602661
+    locked: 0
+  - name: Player
+    uniqueID: 1186426769
+    locked: 0
+  - name: Foreground
+    uniqueID: 882699253
+    locked: 0
+  - name: UI
+    uniqueID: 716072655
     locked: 0
   m_RenderingLayers:
   - Default
